@@ -1,0 +1,9 @@
+# This is a placeholder for the main entry point, which should be generated or replaced with the appropriate logic.
+#include <raft/node.h>
+
+int main(int argc, char** argv) {
+    // Example of starting a raft node
+    raft::Node node;
+    node.start();
+    return 0;
+}

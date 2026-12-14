@@ -1,0 +1,7 @@
+#!/bin/sh
+# Test runner script for raft-state-machine in C++
+cmake -E make_directory build
+cd build
+cmake ..
+make
+./raft_state_machine_test
